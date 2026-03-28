@@ -1,0 +1,18 @@
+- `[x]` Backend implementation
+  - `[x]` Set up package.json and dependencies
+  - `[x]` Create server entry points (server.js, app.js)
+  - `[x]` Setup MongoDB connection (db.js)
+  - `[x]` Configure Swagger (swagger.js)
+  - `[x]` Create Models (User.js, Task.js)
+  - `[x]` Create Middlewares (auth.js, role.js, errorHandler.js)
+  - `[x]` Create Controllers (auth, task, admin)
+  - `[x]` Create Validators (auth, task)
+  - `[x]` Setup Routes
+- `[x]` Frontend implementation
+  - `[x]` Initialize Vite Project
+  - `[x]` Setup Axios and Context
+  - `[x]` Create UI Components (Navbar, TaskCard, TaskForm, ProtectedRoute)
+  - `[x]` Create Pages (Login, Register, Dashboard, AdminPanel)
+  - `[x]` Add Vanilla CSS index.css with rich aesthetics
+- `[x]` Shared/Root implementation
+  - `[x]` Write README.md with setup guide and scalability plan
